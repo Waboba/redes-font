@@ -1,20 +1,15 @@
-# This is a sample Python script.
+from download_data import download_data
+import torch
+import juez
 
-# Press Mayús+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
-
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+def main():
+   train,test=download_data()
+   model = torch.load("modelos/juez.pth")
+   juez.evaluar(model,test)
 
 
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':
-    import torch
-
-    print(torch.__version__)
-    print(torch.cuda.is_available())
-    print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else "No GPU")
+    main()
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
