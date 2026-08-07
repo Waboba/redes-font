@@ -1,0 +1,39 @@
+brotlicffi @ file:///C:/miniconda3/conda-bld/brotlicffi_1764961370587/work
+certifi @ file:///C:/Users/task_DuwerqRfSL2rb_0/croot/certifi_1785412607861/work/certifi
+cffi @ file:///C:/Users/task_IuQViaCeTZa9W_0/croot/cffi_1784189024025/work
+charset-normalizer @ file:///C:/Users/task_cU6cRRWFQl6Bt_0/croot/charset-normalizer_1782917499173/work
+contourpy==1.3.3
+cycler==0.12.1
+filelock @ file:///C:/Users/task_178170259649405/croot/filelock_1781703380481/work
+fonttools==4.63.0
+gmpy2 @ file:///C:/miniconda3/conda-bld/gmpy2_1764748103115/work
+idna @ file:///C:/Users/task_178056140082204/croot/idna_1780561467236/work
+Jinja2 @ file:///C:/b/abs_920kup4e6u/croot/jinja2_1741711580669/work
+kiwisolver==1.5.0
+MarkupSafe @ file:///C:/Users/task_178239072175843/croot/markupsafe_1782390848574/work
+matplotlib==3.11.1
+mkl-service==2.4.0
+mkl_fft @ file:///C:/Users/dev-admin/mkl/mkl_fft_1730823082242/work
+mkl_random @ file:///C:/Users/dev-admin/mkl/mkl_random_1730822522280/work
+mpmath @ file:///C:/b/abs_7833jrbiox/croot/mpmath_1690848321154/work
+networkx @ file:///C:/miniconda3/conda-bld/networkx_1765378660274/work
+numpy @ file:///C:/b/abs_0123vcxhf8/croot/numpy_and_numpy_base_1725470331966/work/dist/numpy-2.0.1-cp311-cp311-win_amd64.whl#sha256=46eb5850478cda64bda6d2f2d3d6ad8ceeb7cc168b83532e4f9dbbcb42e22ab2
+packaging==26.0
+pandas==3.0.5
+pillow @ file:///C:/b/abs_b50vowcrzo/croot/pillow_1738010273782/work
+pycparser @ file:///C:/Users/task_177495971060608/croot/pycparser_1774959807716/work
+pyparsing==3.3.2
+PySocks @ file:///C:/miniconda3/conda-bld/pysocks_1761753028158/work
+python-dateutil==2.9.0.post0
+PyYAML @ file:///C:/miniconda3/conda-bld/pyyaml_1763465512847/work
+requests @ file:///C:/Users/task_178034870851729/croot/requests_1780348781727/work
+seaborn==0.13.2
+six==1.17.0
+sympy @ file:///C:/miniconda3/conda-bld/sympy_1764762983779/work
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+typing_extensions @ file:///C:/Users/task_XGSspINPRKGcP_0/croot/typing_extensions_1784101076376/work
+tzdata==2026.3
+urllib3 @ file:///C:/Users/task_177853588401322/croot/urllib3_1778536216654/work
+win_inet_pton @ file:///C:/miniconda3/conda-bld/win_inet_pton_1761746278197/work
